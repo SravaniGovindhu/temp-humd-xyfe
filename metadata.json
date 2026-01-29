@@ -1,0 +1,7 @@
+{
+  "name": "ClimateHub Pro IoT Monitor",
+  "description": "A high-end IoT monitoring dashboard for smart home climate control featuring real-time data visualization, smart insights powered by Gemini, and comprehensive device management.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
